@@ -12,6 +12,8 @@
 python3 main.py
 ```
 
+`python3 main.py` writes `entry.png` (the front page, byte for byte) to the output directory — `$MAKEFUN_OUTPUT_DIR` when set, otherwise `/output`. To regenerate `front-page.png` itself, run `python3 draw.py` (needs Pillow).
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=2xe6n3ve&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
